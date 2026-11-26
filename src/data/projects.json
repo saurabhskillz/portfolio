@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Sales Dashboard",
+    "description": "Interactive Power BI dashboard visualizing quarterly sales trends, regional performance, and product profitability.",
+    "image": "/assets/projects_img/project-1.png",
+    "tech": ["Power BI", "DAX", "Excel"],
+    "link": "https://app.powerbi.com/view?r=..."
+  },
+  {
+    "id": 2,
+    "title": "Customer Churn Prediction",
+    "description": "ML pipeline using Python (Scikit‑learn) to predict customer churn with 85% accuracy.",
+    "image": "/assets/projects_img/project-2.png",
+    "tech": ["Python", "Pandas", "Scikit‑learn", "Plotly"],
+    "link": "https://github.com/yourusername/churn-prediction"
+  },
+  {
+    "id": 3,
+    "title": "Supply Chain Optimizer",
+    "description": "SQL‑based analysis of inventory levels and demand forecasting to reduce stock‑outs by 30%.",
+    "image": "/assets/projects_img/project-3.png",
+    "tech": ["SQL", "PostgreSQL", "Python"],
+    "link": "#"
+  }
+]

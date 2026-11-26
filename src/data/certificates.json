@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Microsoft Power BI Data Analyst Associate",
+    "issuer": "Microsoft",
+    "date": "Oct 2023",
+    "url": "https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst"
+  },
+  {
+    "id": 2,
+    "title": "Tableau Desktop Specialist",
+    "issuer": "Tableau",
+    "date": "Mar 2024",
+    "url": "https://www.tableau.com/certification/tableau-desktop"
+  },
+  {
+    "id": 3,
+    "title": "Google Data Analytics Professional Certificate",
+    "issuer": "Coursera / Google",
+    "date": "Jul 2024",
+    "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+  }
+]

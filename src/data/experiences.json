@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "role": "Senior Data Analyst",
+    "company": "ABC Analytics Ltd.",
+    "duration": "Jan 2022 – Present",
+    "description": "Led a team of 3 analysts to build Power BI dashboards that reduced reporting time by 40%. Implemented automated data pipelines using Python and Airflow, cutting manual effort by 60%."
+  },
+  {
+    "id": 2,
+    "role": "Data Analyst",
+    "company": "XYZ Corp.",
+    "duration": "Jun 2019 – Dec 2021",
+    "description": "Delivered weekly KPI reports using Excel and SQL, achieving a 98% accuracy rate. Created interactive Tableau visualizations for executive stakeholders."
+  }
+]
